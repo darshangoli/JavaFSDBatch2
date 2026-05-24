@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form{
+    background-color: white;
+    padding: 10%;
+    border: 1px solid black;
+    box-shadow: 0 4px 12px black;
+    width: 300px;
+    border-radius: 20px;
+}
+
+input, select{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: green;
+    color: antiquewhite;
+    border-radius: 5px;
+}
+
